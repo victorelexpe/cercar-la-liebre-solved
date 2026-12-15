@@ -14,3 +14,14 @@ keywords:
   - Alfonso X
   - hunt games
   - retrograde analysis
+preferred-citation:
+  type: article
+  title: "Cercar la liebre, the hunt game of Alfonso X's Libro de los juegos (1283), is a win for the hunters"
+  authors:
+    - family-names: "Elexpe Ahamri"
+      given-names: "Victor Hasim"
+      orcid: "https://orcid.org/0009-0004-5047-8720"
+  year: 2026
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.25241832"

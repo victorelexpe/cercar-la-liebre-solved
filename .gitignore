@@ -2,7 +2,6 @@ liebre/liebre
 liebre/verificador
 *.dSYM
 fuentes/
-paper/*.pdf
 paper/*.log
 CLAUDE.md
 .DS_Store
