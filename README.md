@@ -1,6 +1,6 @@
 # Cercar la liebre, solved
 
-[![Note DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25241832.svg)](https://doi.org/10.5281/zenodo.25241832) [![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25241237.svg)](https://doi.org/10.5281/zenodo.25241237)
+[![Note DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25241831.svg)](https://doi.org/10.5281/zenodo.25241831) [![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25241237.svg)](https://doi.org/10.5281/zenodo.25241237)
 
 *Cercar la liebre* ("corner the hare") is described on fol. 91v of Alfonso X's *Libro de los juegos* (Escorial, MS T.I.6, 1283). Murray called it "the earliest example of a hunt-game". One player has a single hare that cannot be captured. The other has twelve, eleven or ten hunters that must trap it.
 
@@ -8,7 +8,7 @@ This repository solves the game by retrograde analysis, under every reading of t
 
 **Result.** With twelve hunters, the hunters win in all 18 rule variants, for every placement of the extra hunters and whoever moves first. With eleven or ten they win in every variant in which hunters may move backwards. The hare wins from the initial position in no variant. This confirms the manuscript: the hunters can trap the hare with twelve, eleven or ten pieces "if they know how to play it well".
 
-The note is [`paper/note.pdf`](paper/note.pdf) (source `paper/note.tex`), archived on Zenodo: [doi:10.5281/zenodo.25241832](https://doi.org/10.5281/zenodo.25241832). The code and results are archived separately: [doi:10.5281/zenodo.25241237](https://doi.org/10.5281/zenodo.25241237).
+The note is [`paper/note.pdf`](paper/note.pdf) (source `paper/note.tex`), archived on Zenodo: [doi:10.5281/zenodo.25241831](https://doi.org/10.5281/zenodo.25241831). The code and results are archived separately: [doi:10.5281/zenodo.25241237](https://doi.org/10.5281/zenodo.25241237).
 
 ## The source
 
@@ -95,7 +95,7 @@ With nine hunters (T = 8), the hunters win only 1.0% of positions (674,492 of 65
 
 ## How to cite
 
-V. H. Elexpe Ahamri, *Cercar la liebre, the hunt game of Alfonso X's Libro de los juegos (1283), is a win for the hunters*, 2026. Zenodo, [doi:10.5281/zenodo.25241832](https://doi.org/10.5281/zenodo.25241832). Code and results: [doi:10.5281/zenodo.25241237](https://doi.org/10.5281/zenodo.25241237).
+V. H. Elexpe Ahamri, *Cercar la liebre, the hunt game of Alfonso X's Libro de los juegos (1283), is a win for the hunters*, 2026. Zenodo, [doi:10.5281/zenodo.25241831](https://doi.org/10.5281/zenodo.25241831). Code and results: [doi:10.5281/zenodo.25241237](https://doi.org/10.5281/zenodo.25241237).
 
 ## License
 
