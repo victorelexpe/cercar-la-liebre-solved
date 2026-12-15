@@ -1,0 +1,15 @@
+T=9 diag=none retroceso=0 multisalto=0
+suma capa k=10: fa0cd9bd2b3d3ee8
+suma capa k=11: a7dc6189f9f98570
+suma capa k=12: b5f3e405bc0d0da5
+12 cazadores (extra en a3,b3) | empieza liebre: ganan los cazadores | empiezan cazadores: ganan los cazadores
+12 cazadores (extra en a3,d3) | empieza liebre: ganan los cazadores | empiezan cazadores: ganan los cazadores
+12 cazadores (extra en a3,e3) | empieza liebre: ganan los cazadores | empiezan cazadores: ganan los cazadores
+12 cazadores (extra en b3,d3) | empieza liebre: ganan los cazadores | empiezan cazadores: ganan los cazadores
+12 cazadores (extra en b3,e3) | empieza liebre: ganan los cazadores | empiezan cazadores: ganan los cazadores
+12 cazadores (extra en d3,e3) | empieza liebre: ganan los cazadores | empiezan cazadores: ganan los cazadores
+11 cazadores (extra en a3) | empieza liebre: ganan los cazadores | empiezan cazadores: ganan los cazadores
+11 cazadores (extra en b3) | empieza liebre: ganan los cazadores | empiezan cazadores: ganan los cazadores
+11 cazadores (extra en d3) | empieza liebre: ganan los cazadores | empiezan cazadores: ganan los cazadores
+11 cazadores (extra en e3) | empieza liebre: ganan los cazadores | empiezan cazadores: ganan los cazadores
+10 cazadores | empieza liebre: ganan los cazadores | empiezan cazadores: ganan los cazadores

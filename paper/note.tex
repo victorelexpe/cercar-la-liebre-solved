@@ -1,0 +1,112 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage[utf8]{inputenc}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{observation}{Observation}
+
+\input{tablas.tex}
+
+\title{\emph{Cercar la liebre}, the hunt game of Alfonso X's\\ \emph{Libro de los juegos} (1283), is a win for the hunters}
+\author{Victor Hasim Elexpe Ahamri\\ \small\texttt{https://github.com/victorelexpe/cercar-la-liebre-solved}}
+\date{December 2026\\ \textbf{\Borrador}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\emph{Cercar la liebre} (``corner the hare'') is described on fol.~91v of Alfonso~X's \emph{Libro de los juegos} (1283) and is, in Murray's words, the earliest example of a hunt game. One player has a single hare that cannot be captured. The other has twelve, eleven or ten hunters that must trap it. We solve the game by retrograde analysis. The source leaves the board's diagonals, the hunters' backward moves and the placement of the extra hunters unstated, so we solve all 18 combinations of the readings in use and every placement. With twelve hunters, the hunters win in every variant, whoever moves first. With eleven or ten hunters they also win in every variant in which hunters may move backwards. The hare never wins from the initial position. With all diagonals, hunters free to step in any direction and optional multiple jumps (Murray's reading), and with the extra hunters on a3 and e3, the hunters can even win with twelve without losing a single piece. This confirms the manuscript's claims that the hunters can trap the hare with twelve, eleven or ten pieces ``if they know how to play it well'', and that nine cannot. All tables were computed twice, by two independent programs, and agree position by position.
+\end{abstract}
+
+\section{Introduction}
+
+The \emph{Libro de los juegos} commissioned by Alfonso~X of Castile (Escorial, MS T.I.6, completed 1283) describes chess, dice and tables games, and a short treatise on games played on the alquerque board. Among them is \emph{cercar la liebre}, played on the board of \emph{alquerque de doze}. Murray called it ``the earliest example of a hunt-game''~\cite[p.~98]{Murray}, and Golladay traces to it a family of later hunt games that includes fox and geese~\cite[p.~618]{Golladay}.
+
+Hunt games pit one strong piece against many weak ones. The best known solved member of the family is the Nepalese \emph{bagh chal} (tigers and goats), which Jin and Nievergelt proved to be a draw~\cite{JinNievergelt}. As far as we could find (December 2026), \emph{cercar la liebre} had not been solved. The Ludii database~\cite{Ludii} records its rules without an analysis, and the game does not appear in public catalogues of solved games.
+
+The manuscript makes claims about the game that can be checked: that the hunters can trap the hare with twelve, eleven or ten pieces if they play well, and that nine never can. We check them.
+
+\section{The rules in the source}
+
+We quote the critical transcription of Golladay~\cite[p.~1372]{Golladay} (fol.~91v), and the English translation given there~\cite[p.~625]{Golladay}:
+
+\begin{quote}\small
+\emph{toman un trebeio \& ponenlo en medio dell Alquerque. \& ponen doze dotra color en Az a sso el o onze o diez segunt ponen entressi so postura aquellos quel an de iogar. Et iuegan lo desta guisa ha de andar primero aquell trebeio. \& los otros quantos quier que sean luego empos ell. Et aquel trebeio solo es atreguado quel no an de leuar mas an lo de encerrar en una casa; de guisa que no haya otra do yr. Et el leuara delos otros quantos pudiere passando sobrellos; segunt dixiemos duna raya a otra en derecho. [\dots] pero si los trebeios fueren doze; por leuar uno fican onze. \& pueden lo leuar con ellos alli do quieren. esso mismo faran con diez silo bien sopieren iogar. mas si delos diez leuare uno; los nueue que fincan nunqua lo pueden encerrar en ninguna manera. \& pierden por y el iuego.}
+
+``they take one piece and place it in the center of the board and they put twelve of the other color in a troop formation beneath him, or eleven or ten as they agree upon their wager between them [\dots] that [rabbit] piece is to move first and the others, however many they are, then after him. And that single piece alone is safe from capture because they are not to remove but rather they are to trap him on one space so that there is nowhere else to go. And he will capture as many of the others as he should be able to by jumping over them [\dots] straight across. [\dots] But if there were twelve pieces, by removing one eleven remain, and they can carry him with them wherever they want. That same thing they will do with ten if they know how to play it well. But if of the ten one is removed, the nine that remain never can trap him in any way, and therefore they lose the game.''
+\end{quote}
+
+The text fixes: the hare starts at the centre and moves first; the hare cannot be captured; it captures by the short leap of alquerque, taking ``as many of the others as he can'', which suggests but does not settle that several captures may be made in one turn; the hunters win by leaving the hare without a move; and the hare wins when nine hunters remain. It does not fix whether multiple jumps are allowed, whether hunters may step backwards, which diagonals the board has, or on which points the hunters stand beyond ``in formation, beneath him''.
+
+\section{Rules solved}
+
+The board is the $5\times5$ alquerque board. Points are named a1--e5, rank~1 being the hunters' side. Both sides step to an adjacent empty point along a line. The hare captures by leaping along a line over an adjacent hunter to the empty point beyond. Captures are not compulsory. The hare starts on c3. Ten hunters fill ranks 1--2; with eleven or twelve, the extra hunters stand on rank~3. The hunters win when the hare cannot move. The hare wins when at most $T$ hunters remain, with $T=9$ as in the source. A player who cannot move loses (this only happens to the hunters in variants without backward moves). Positions from which neither side can force a win are draws.
+
+The open points are solved as variants:
+\begin{itemize}
+\item \textbf{Diagonals:} all diagonals of the alquerque board; only the two long diagonals; none.
+\item \textbf{Backward moves:} hunters may step towards rank~1 or not (sideways moves are always allowed).
+\item \textbf{Multiple jumps:} not allowed; optional (the hare may stop at any time); compulsory once the hare has jumped.
+\item \textbf{Placement:} every choice of the extra hunters among a3, b3, d3, e3.
+\item \textbf{First move:} we give both, although the source has the hare move first.
+\end{itemize}
+The rule sets in the Ludii database~\cite{Ludii} are among these variants: its ``Alfonso X'' and ``Murray'' rule sets use all diagonals, hunters stepping in any direction and the extra hunters on a3 and e3, without and with multiple jumps; its ``Less Diagonal'' board is our ``long only''. Ludii and Wikipedia have the hunters move first.
+
+\section{Method and verification}
+
+A position is the hare's point, the set of hunters and the side to move. Captures only remove hunters, so positions split into layers by the number $k$ of hunters, and a capture always leads to a lower layer. With $k$ hunters there are $2\cdot25\binom{24}{k}$ positions, about $1.35\times10^8$ for $k=12$.
+
+The solver (\texttt{liebre.c}) handles the layers from $k=T+1$ upwards by standard retrograde analysis~\cite{Gasser}. Each position gets a counter of moves not yet known to lose; won and lost positions are propagated backwards through un-moves inside the layer, while captures look up the already solved lower layers. Positions never resolved are draws, that is, games that go on forever with best play. Each variant takes about three minutes on a laptop.
+
+The verifier (\texttt{verificador.c}) was written separately and shares no code with the solver. It indexes positions directly by bitmask, never generates un-moves, and simply sweeps all positions forwards until no value changes, which yields the least fixed point. For each of the 21 runs reported here (18 variants and 3 extra thresholds), the two programs agree on the number of wins, losses and draws of every layer, on a hash of the full value table of every layer, and on every starting position: about \TotalPositions{} billion position values in all. As a check of the check, five deliberate bugs planted in copies of the solver (a missing jump direction, no sideways moves, no multiple jumps, an off-by-one counter, a wrong stalemate rule) were all detected by the comparison, while an unmodified copy was not.
+
+\section{Results}
+
+Table~\ref{tab:variants} gives the value of every starting position with $T=9$. H means the hunters win, D a draw, R that the hare wins. When the result depends on where the extra hunters stand, the exceptions are listed by file (for example, ``b:D'' means a draw when the extra hunter stands on b3).
+
+\begin{table}[ht]
+\centering\small
+\VariantTable
+\caption{Value of the starting position with best play ($T=9$). ``R first'': the hare moves first, as in the source.}
+\label{tab:variants}
+\end{table}
+
+\begin{theorem}
+With twelve hunters, the hunters win \emph{cercar la liebre} in all 18 variants, for every placement of the extra hunters and whoever moves first. With eleven or ten hunters they win in every variant in which hunters may move backwards. The hare wins from no starting position in any variant.
+\end{theorem}
+
+The hunters' margin is large. Under Murray's reading (all diagonals, backward moves, optional multiple jumps), Table~\ref{tab:noloss} gives the values when the hare wins as soon as it captures a single hunter ($T=n-1$).
+
+\begin{table}[ht]
+\centering\small
+\NoLossTable
+\caption{All diagonals, backward moves, optional multiple jumps: value when the hare wins by capturing one hunter.}
+\label{tab:noloss}
+\end{table}
+
+\begin{observation}
+Under these rules, twelve hunters with the extra pieces on a3 and e3 (or a3 and b3, or d3 and e3) trap the hare without losing a single piece, whoever moves first. With the other placements the hare, moving first, can take at least one hunter (with b3 and d3, even moving second), although the hunters still win with $T=9$.
+\end{observation}
+
+Finally, we let the game continue below nine hunters ($T=8$) to test the claim that nine hunters ``never can trap him in any way''. Of the \NinePositions{} positions with nine hunters, the hunters win only \NineHunterWins{} (\NineHunterPct\%). These are positions in which the hare is already nearly enclosed: in every one of them with the hare to move, it has no capture and at most \NineMaxMoves{} free neighbouring points. The hare wins \NineHarePct\% and \NineDrawPct\% are draws.
+
+\section{Did Alfonso X get it right?}
+
+Yes. The manuscript says the hunters can trap the hare with twelve, eleven or ten pieces if they play well, and they can: with twelve in every reading of the rules, and with eleven or ten whenever they may step backwards. It says nine can never do it, and from essentially every position they cannot. The only exception is the literal ``in any way'', since about one percent of nine-hunter positions, already nearly closed, are still won by the hunters. Murray reads the passage as saying that a good player can give his adversary odds of one or two men~\cite[p.~98]{Murray}, as quoted in~\cite[p.~602]{Golladay}. The computation agrees: the reduced games are not balanced, and with backward moves ten hunters still win.
+
+\section*{Reproducibility}
+
+The code, the results of every run, and the scripts to regenerate the tables of this note are at the repository above. Each variant needs about 1~GB of memory for the solver and 1.7~GB for the verifier.
+
+\begin{thebibliography}{9}
+\bibitem{Golladay} S.~Musser Golladay, \emph{Los libros de acedrex dados e tablas: Historical, artistic and metaphysical dimensions of Alfonso X's Book of Games}, PhD dissertation, University of Arizona, 2007.
+\bibitem{Murray} H.~J.~R. Murray, \emph{A History of Board-Games Other Than Chess}, Clarendon Press, Oxford, 1952.
+\bibitem{JinNievergelt} L.~Jin and J.~Nievergelt, Tigers and goats is a draw, in \emph{Games of No Chance 3}, MSRI Publications 56, Cambridge University Press, 2009.
+\bibitem{Gasser} R.~Gasser, Solving Nine Men's Morris, \emph{Computational Intelligence} 12 (1996), 24--41.
+\bibitem{Ludii} Ludii Portal, \emph{Cercar La Liebre}, \url{https://ludii.games/details.php?keyword=Cercar\%20La\%20Liebre}, accessed December 2026.
+\end{thebibliography}
+
+\end{document}

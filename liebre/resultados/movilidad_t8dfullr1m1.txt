@@ -1,0 +1,12 @@
+T=8 diag=full retroceso=1 multisalto=1
+T=8 diag=full retroceso=1 multisalto=1 capa=9
+jugadas liebre=0  ganan cazadores 34816  gana liebre 0
+jugadas liebre=1  ganan cazadores 29768  gana liebre 235512
+jugadas liebre=2  ganan cazadores 7248  gana liebre 1378908
+jugadas liebre=3  ganan cazadores 0  gana liebre 1745184
+jugadas liebre=4  ganan cazadores 0  gana liebre 618108
+jugadas liebre=5  ganan cazadores 0  gana liebre 438716
+jugadas liebre=6  ganan cazadores 0  gana liebre 431052
+jugadas liebre=7  ganan cazadores 0  gana liebre 163452
+jugadas liebre=8  ganan cazadores 0  gana liebre 14516
+jugadas liebre=39  ganan cazadores 0  gana liebre 18565404

@@ -1,0 +1,4 @@
+reglas: T=9 diagonales=long retroceso=1 multisalto=2
+capa k=10:   98062800 posiciones | liebre 45068412, cazadores 52848408, tablas 145980
+capa k=11:  124807200 posiciones | liebre 20752008, cazadores 104044988, tablas 10204
+capa k=12:  135207800 posiciones | liebre 9611428, cazadores 125594752, tablas 1620
