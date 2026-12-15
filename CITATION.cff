@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Cercar la liebre, the hunt game of Alfonso X's Libro de los juegos (1283), is a win for the hunters"
+authors:
+  - family-names: "Elexpe Ahamri"
+    given-names: "Victor Hasim"
+    orcid: "https://orcid.org/0009-0004-5047-8720"
+license: MIT
+repository-code: "https://github.com/victorelexpe/cercar-la-liebre-solved"
+version: "1.0.0"
+date-released: "2026-12-15"
+keywords:
+  - cercar la liebre
+  - Alfonso X
+  - hunt games
+  - retrograde analysis
