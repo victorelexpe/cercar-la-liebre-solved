@@ -2,6 +2,7 @@
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{booktabs}
+\usepackage{graphicx}
 \usepackage{hyperref}
 \usepackage[utf8]{inputenc}
 
@@ -45,7 +46,14 @@ The text fixes: the hare starts at the centre and moves first; the hare cannot b
 
 The board is the $5\times5$ alquerque board. Points are named a1--e5, rank~1 being the hunters' side. Both sides step to an adjacent empty point along a line. The hare captures by leaping along a line over an adjacent hunter to the empty point beyond. Captures are not compulsory. The hare starts on c3. Ten hunters fill ranks 1--2; with eleven or twelve, the extra hunters stand on rank~3. The hunters win when the hare cannot move. The hare wins when at most $T$ hunters remain, with $T=9$ as in the source. A player who cannot move loses (this only happens to the hunters in variants without backward moves). Positions from which neither side can force a win are draws.
 
-The open points are solved as variants:
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.38\textwidth]{tablero.pdf}
+\caption{The alquerque board with all diagonals and the starting position. The hare (H) stands on c3, ten hunters on ranks 1--2; the extra hunters, when there are eleven or twelve, stand on some of the dashed points a3, b3, d3, e3.}
+\label{fig:board}
+\end{figure}
+
+Figure~\ref{fig:board} shows the board. The open points are solved as variants:
 \begin{itemize}
 \item \textbf{Diagonals:} all diagonals of the alquerque board; only the two long diagonals; none.
 \item \textbf{Backward moves:} hunters may step towards rank~1 or not (sideways moves are always allowed).
