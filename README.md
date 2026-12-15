@@ -1,5 +1,7 @@
 # Cercar la liebre, solved
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25241237.svg)](https://doi.org/10.5281/zenodo.25241237)
+
 *Cercar la liebre* ("corner the hare") is described on fol. 91v of Alfonso X's *Libro de los juegos* (Escorial, MS T.I.6, 1283). Murray called it "the earliest example of a hunt-game". One player has a single hare that cannot be captured. The other has twelve, eleven or ten hunters that must trap it.
 
 This repository solves the game by retrograde analysis, under every reading of the rules that the source leaves open, and checks every result with a second, independent program.
@@ -90,6 +92,10 @@ With nine hunters (T = 8), the hunters win only 1.0% of positions (674,492 of 65
 - S. Musser Golladay, *Los libros de acedrex dados e tablas: Historical, artistic and metaphysical dimensions of Alfonso X's Book of Games*, PhD dissertation, University of Arizona, 2007.
 - H. J. R. Murray, *A History of Board-Games Other Than Chess*, Oxford, 1952.
 - Ludii Portal, [Cercar La Liebre](https://ludii.games/details.php?keyword=Cercar%20La%20Liebre).
+
+## How to cite
+
+V. H. Elexpe Ahamri, *Cercar la liebre, the hunt game of Alfonso X's Libro de los juegos (1283), is a win for the hunters*, 2026. Zenodo, [doi:10.5281/zenodo.25241237](https://doi.org/10.5281/zenodo.25241237).
 
 ## License
 
